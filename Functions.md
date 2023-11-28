@@ -13,7 +13,7 @@ engine_control(13, 12, 1, 210);
 
 `ⓘ required`
 
-DC Motor Input Pin
+DC Motor Input Pin [ Forward or Backward Pin ]
 
 `engine_id → Int`
 
