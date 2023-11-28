@@ -1,1 +1,1 @@
-Engine Control is [![](https://img.shields.io/badge/available_in_the_Arduino_Library_Manager-2ea44f?style=for-the-badge)](https://downloads.arduino.cc/libraries/logs/github.com/Arduino-Library-Collection/Engine-Control/)
+[![](https://img.shields.io/badge/Available_in_the_Arduino_Library_Manager-informational?style=for-the-badge)](https://downloads.arduino.cc/libraries/logs/github.com/Arduino-Library-Collection/Engine-Control/)
