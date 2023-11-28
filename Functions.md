@@ -10,16 +10,19 @@ engine_control(13, 12, 1, 210);
 ```
 
 `pin → Int`
+
 `ⓘ required`
 
 DC Motor Input Pin
 
 `engine_id → Int`
+
 `ⓘ required`
 
 DC Motor Pin
 
 `mode → Int`
+
 `ⓘ required`
 
 `Values`
@@ -28,6 +31,7 @@ DC Motor Pin
 - `1` Enables the Engine
 
 `speed → Int`
+
 `ⓘ optional`
 
 `Min. Value`
