@@ -40,6 +40,7 @@ DC Motor Pin
 Speed of the rotation
 
 ### Example
+
 ```ino
 dc_control(13, 12, 1, 210);
 ```
