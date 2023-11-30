@@ -1,7 +1,7 @@
 ### Definition
 
 ```ino
-dc_control(int pin, int engine_id, int mode, int speed);
+dc_control(int pin, int dc_pin, int mode, int speed);
 ```
 
 `pin → Int`
@@ -10,7 +10,7 @@ dc_control(int pin, int engine_id, int mode, int speed);
 
 DC Motor Input Pin [ Forward or Backward Pin ]
 
-`engine_id → Int`
+`dc_pin → Int`
 
 `ⓘ required`
 
