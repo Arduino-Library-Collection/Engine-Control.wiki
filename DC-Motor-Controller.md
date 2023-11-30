@@ -1,7 +1,7 @@
 ### Definition
 
 ```ino
-engine_control(int pin, int engine_id, int mode, int speed);
+dc_control(int pin, int engine_id, int mode, int speed);
 ```
 
 `pin → Int`
@@ -41,5 +41,5 @@ Speed of the rotation
 
 ### Example
 ```ino
-engine_control(13, 12, 1, 210);
+dc_control(13, 12, 1, 210);
 ```
