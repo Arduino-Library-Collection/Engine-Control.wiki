@@ -1,4 +1,4 @@
-#### Definition
+### Definition
 
 ```ino
 engine_control(int pin, int engine_id, int mode, int speed);
@@ -39,7 +39,7 @@ DC Motor Pin
 
 Speed of the rotation
 
-#### Example
+### Example
 ```ino
 engine_control(13, 12, 1, 210);
 ```
