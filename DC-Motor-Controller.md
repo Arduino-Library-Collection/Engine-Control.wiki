@@ -6,6 +6,12 @@
 attachInput1(int pin);
 ```
 
+#### attachInput2
+
+```ino
+attachInput2(int pin);
+```
+
 #### Input1
 
 ```ino
