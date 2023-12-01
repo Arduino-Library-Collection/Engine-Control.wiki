@@ -1,3 +1,6 @@
+> [!CAUTION]
+> A H-Bridge is required to control a DC motor with this library
+
 ### Functions
 
 #### attachInput1
