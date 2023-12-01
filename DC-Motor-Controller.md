@@ -19,18 +19,8 @@ Input1(int mode, int speed);
 ```
 **speed**
 
-`Min. Value`
+`Min. Value` `0`
 
-- `0`
-
-`Max. Value`
-
-- `240`
+`Max. Value` `240`
 
 Speed of the rotation
-
-### Example
-
-```ino
-dc_control(13, 12, 1, 210);
-```
