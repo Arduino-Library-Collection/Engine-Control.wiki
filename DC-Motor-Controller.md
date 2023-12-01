@@ -1,7 +1,15 @@
-### Definition
+### Functions
+
+#### attachInput1
 
 ```ino
-dc_control(int mode, int speed);
+attachInput1(int pin);
+```
+
+#### Input1
+
+```ino
+Input1(int mode, int speed);
 ```
 
 `pin → Int`
