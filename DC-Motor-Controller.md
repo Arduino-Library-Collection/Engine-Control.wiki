@@ -1,7 +1,7 @@
 ### Definition
 
 ```ino
-dc_control(int pin, int dc_pin, int mode, int speed);
+dc_control(int mode, int speed);
 ```
 
 `pin → Int`
