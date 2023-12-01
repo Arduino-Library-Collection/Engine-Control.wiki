@@ -12,7 +12,7 @@ attachInput1(int pin);
 attachInput2(int pin);
 ```
 
-#### attachEngine(int pin);
+#### attachEngine
 
 ```ino
 attachEngine(int pin);
@@ -23,10 +23,9 @@ attachEngine(int pin);
 ```ino
 Input1(int mode, int speed);
 ```
-**speed**
 
-`Min. Value` `0`
+#### Input2
 
-`Max. Value` `240`
-
-Speed of the rotation
+```ino
+Input2(int mode, int speed);
+```
