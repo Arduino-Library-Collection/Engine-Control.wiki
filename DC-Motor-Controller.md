@@ -12,6 +12,12 @@ attachInput1(int pin);
 attachInput2(int pin);
 ```
 
+#### attachEngine(int pin);
+
+```ino
+attachEngine(int pin);
+```
+
 #### Input1
 
 ```ino
