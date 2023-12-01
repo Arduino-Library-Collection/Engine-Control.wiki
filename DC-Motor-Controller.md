@@ -18,6 +18,12 @@ attachInput2(int pin);
 attachEngine(int pin);
 ```
 
+#### attach
+
+```ino
+attach(int input1, int input2, int engine);
+```
+
 #### Input1
 
 ```ino
