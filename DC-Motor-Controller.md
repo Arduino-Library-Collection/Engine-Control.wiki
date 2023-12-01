@@ -17,31 +17,7 @@ attachInput2(int pin);
 ```ino
 Input1(int mode, int speed);
 ```
-
-`pin → Int`
-
-`ⓘ required`
-
-DC Motor Input Pin [ Forward or Backward Pin ]
-
-`dc_pin → Int`
-
-`ⓘ required`
-
-DC Motor Pin
-
-`mode → Int`
-
-`ⓘ required`
-
-`Values`
-
-- `0` Disables the Engine
-- `1` Enables the Engine
-
-`speed → Int`
-
-`ⓘ optional`
+**speed**
 
 `Min. Value`
 
