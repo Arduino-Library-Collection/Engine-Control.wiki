@@ -29,7 +29,7 @@ struct setup pin1 = { 1, 2, 3 };
 
 # Functions
 
-### moveDirectCurrent
+## moveDirectCurrent
 
 ```ino
 moveDirectCurrent(int i, int mode1, int mode2, const speed);
