@@ -1,7 +1,7 @@
 > [!CAUTION]
 > A H-Bridge is required to control a DC motor with this library
 
-### Setup
+# Setup
 
 ```ino
 struct setup pin[i] = { input1, input2, dc };
@@ -23,16 +23,16 @@ IN2 Pin
 
 DC Pin
 
-#### Examples
+## Examples
 
 ```ino
 struct setup pin1 = { 1, 2, 3 };
 struct setup pin2 = { 1, 2, 3 };
 ```
 
-### Functions
+# Functions
 
-#### moveDirectCurrent
+## moveDirectCurrent
 
 ```ino
 moveDirectCurrent(int i, int mode1, int mode2, const speed);
@@ -50,7 +50,7 @@ LOW or HIGH defined as 0 or 1
 
 Maximum Value of the rotation is 255
 
-#### Examples
+### Examples
 
 ```ino
 moveDC(1, 1, 0, 200);
