@@ -8,15 +8,19 @@ struct setup pin[i] = { input1, input2, dc }
 ```
 
 `[i]`
+
 `Number of the instance`
 
 `input1`
+
 `IN1 Pin`
 
 `input2`
+
 `IN2 Pin`
 
 `dc`
+
 `DC Pin`
 
 #### Examples
@@ -37,10 +41,13 @@ moveDC(int pin_number, int mode, const speed);
 ```
 
 `pin_number`
+
 `Pin Number defined in the Setup`
 
 `mode`
+
 `LOW or HIGH defined as 0 or 1`
 
 `speed`
+
 `Maximum Value of the rotation is 255`
