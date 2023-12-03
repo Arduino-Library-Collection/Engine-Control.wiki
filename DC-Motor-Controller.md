@@ -27,8 +27,6 @@ DC Pin
 
 ```ino
 struct setup pin1 = { 1, 2, 3 }
-```
-```ino
 struct setup pin2 = { 1, 2, 3 }
 ```
 
