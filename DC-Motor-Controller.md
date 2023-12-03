@@ -37,7 +37,7 @@ struct setup pin2 = { 1, 2, 3 }
 #### moveDC
 
 ```ino
-moveDC(int pin_number, int mode, const speed);
+moveDC(int i, int mode1, int mode2, const speed);
 ```
 
 `pin_number`
@@ -48,6 +48,13 @@ Pin Number defined in the Setup
 
 LOW or HIGH defined as 0 or 1
 
-`speed`
+`speed [optional]`
 
 Maximum Value of the rotation is 255
+
+#### Examples
+
+```ino
+moveDC(1, 1, 0, 200);
+moveDC(2, 0, 1);
+```
