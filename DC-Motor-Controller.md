@@ -36,4 +36,11 @@ struct setup pin2 = { 1, 2, 3 }
 moveDC(int pin_number, int mode, const speed);
 ```
 
-`pin_number` `Pin Number defined in the [Setup](#setup)`
+`pin_number`
+`Pin Number defined in the Setup`
+
+`mode`
+`LOW or HIGH defined as 0 or 1`
+
+`speed`
+`Maximum Value of the rotation is 255`
