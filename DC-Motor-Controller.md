@@ -1,6 +1,12 @@
 > [!CAUTION]
 > A H-Bridge is required to control a DC motor with this library
 
+**Content**
+
+* [Get Started](#get-started)
+* [Functions](#functions)
+  * [moveDirectCurrent](#moveDirectCurrent)
+
 # Get Started
 
 ```ino
