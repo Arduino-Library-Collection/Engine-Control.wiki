@@ -19,10 +19,13 @@ IN2 Pin
 `dc`
 DC Pin
 
-#### Example
+#### Examples
 
 ```ino
 struct setup pin1 = { 1, 2, 3 }
+```
+```ino
+struct setup pin2 = { 1, 2, 3 }
 ```
 
 ### Functions
