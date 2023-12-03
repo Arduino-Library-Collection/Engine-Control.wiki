@@ -19,6 +19,12 @@ IN2 Pin
 `dc`
 DC Pin
 
+#### Example
+
+```ino
+struct setup pin1 = { 1, 2, 3 }
+```
+
 ### Functions
 
 #### moveDC
