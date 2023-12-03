@@ -7,27 +7,18 @@
 struct setup pin[i] = { input1, input2, dc };
 ```
 
-`[i]`
+**Description** Set the required pins
 
-Number of the instance
+**Parameters**
+* `[i]` Number of the instance
+* `input1` IN1 Pin
+* `input2` IN2 Pin
+* `dc` DC Pin
 
-`input1`
-
-IN1 Pin
-
-`input2`
-
-IN2 Pin
-
-`dc`
-
-DC Pin
-
-## Examples
+**Example**
 
 ```ino
 struct setup pin1 = { 1, 2, 3 };
-struct setup pin2 = { 1, 2, 3 };
 ```
 
 # Functions
