@@ -1,5 +1,14 @@
 # Get Started
 
+```ino
+struct setup pin[i] = { int servo };
+```
+
+**Description** Configure the details
+
+**Parameters**
+* `servo` Pin of the servo
+
 # Functions
 
 ## attachServo
