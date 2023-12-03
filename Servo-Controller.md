@@ -9,6 +9,12 @@ struct setup pin[i] = { int servo };
 **Parameters**
 * `servo` Pin of the servo
 
+**Example**
+
+```ino
+struct setup pin[i] = {5};
+```
+
 # Functions
 
 ## attachServo
@@ -20,7 +26,7 @@ attachServo(int i, int pin);
 **Description** Attach the Servo to a pin
 
 **Parameters**
-* `i` Index of the Setup configuration number
+* `i` Index of the setup pin
 * `pin` Pin of the servo
 
 **Example**
