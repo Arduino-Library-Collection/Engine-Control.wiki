@@ -18,24 +18,6 @@ struct setup pin1 = {5};
 
 # Functions
 
-## attachServo
-
-```ino
-attachServo(int i, int pin);
-```
-
-**Description** Attach the Servo to a pin
-
-**Parameters**
-* `i` Index of the setup pin
-* `pin` Pin of the servo
-
-**Example**
-
-```ino
-attachServo(int i, int pin);
-```
-
 ## moveServo
 
 ```ino
