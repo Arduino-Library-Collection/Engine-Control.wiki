@@ -4,7 +4,7 @@
 ### Setup
 
 ```ino
-struct setup pin[i] = { input1, input2, dc }
+struct setup pin[i] = { input1, input2, dc };
 ```
 
 `[i]`
@@ -26,8 +26,8 @@ DC Pin
 #### Examples
 
 ```ino
-struct setup pin1 = { 1, 2, 3 }
-struct setup pin2 = { 1, 2, 3 }
+struct setup pin1 = { 1, 2, 3 };
+struct setup pin2 = { 1, 2, 3 };
 ```
 
 ### Functions
