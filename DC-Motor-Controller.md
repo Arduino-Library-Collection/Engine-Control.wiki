@@ -32,13 +32,13 @@ struct setup pin2 = { 1, 2, 3 };
 
 ### Functions
 
-#### moveDC
+#### moveDirectCurrent
 
 ```ino
-moveDC(int i, int mode1, int mode2, const speed);
+moveDirectCurrent(int i, int mode1, int mode2, const speed);
 ```
 
-`pin_number`
+`i`
 
 Pin Number defined in the Setup
 
