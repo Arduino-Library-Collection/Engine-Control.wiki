@@ -4,15 +4,16 @@
 struct setup pin[i] = { int servo };
 ```
 
-**Description** Configure the details
+**Description** Configure the functions
 
 **Parameters**
+* `[i]` Number of the setup profile
 * `servo` Pin of the servo
 
 **Example**
 
 ```ino
-struct setup pin[i] = {5};
+struct setup pin1 = {5};
 ```
 
 # Functions
