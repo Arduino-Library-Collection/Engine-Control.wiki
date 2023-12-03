@@ -1,12 +1,14 @@
-### Functions
+# Get Started
 
-#### attachServo
+# Functions
+
+## attachServo
 
 ```ino
 attachServo(servo, int pin);
 ```
 
-#### moveServo
+## moveServo
 
 ```ino
 moveServo(servo, int angle);
