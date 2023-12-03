@@ -1,7 +1,7 @@
 > [!CAUTION]
 > A H-Bridge is required to control a DC motor with this library
 
-## Setup
+### Setup
 
 ```ino
 struct setup pin[i] = { input1, input2, dc }
@@ -9,19 +9,19 @@ struct setup pin[i] = { input1, input2, dc }
 
 ### `[i]`
 
-`Number of the instance`
+Number of the instance
 
 ### `input1`
 
-`IN1 Pin`
+IN1 Pin
 
 ### `input2`
 
-`IN2 Pin`
+IN2 Pin
 
 ### `dc`
 
-`DC Pin`
+DC Pin
 
 #### Examples
 
@@ -42,12 +42,12 @@ moveDC(int pin_number, int mode, const speed);
 
 ### `pin_number`
 
-`Pin Number defined in the Setup`
+Pin Number defined in the Setup
 
 ### `mode`
 
-`LOW or HIGH defined as 0 or 1`
+LOW or HIGH defined as 0 or 1
 
 ### `speed`
 
-`Maximum Value of the rotation is 255`
+Maximum Value of the rotation is 255
