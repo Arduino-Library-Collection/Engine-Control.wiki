@@ -23,3 +23,9 @@ struct setup pin1 = {5};
 ```ino
 moveServo(int i, int angle);
 ```
+
+**Description** Move a servo
+
+**Parameters**
+* `i` Index of the setup configuration
+* `angle` Angle to rotate
