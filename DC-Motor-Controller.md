@@ -27,7 +27,7 @@ struct setup pin[i] = { input1, input2, dc };
 struct setup pin1 = { 1, 2, 3 };
 ```
 
-## Functions
+# Functions
 
 ### moveDirectCurrent
 
