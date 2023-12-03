@@ -1,7 +1,7 @@
 > [!CAUTION]
 > A H-Bridge is required to control a DC motor with this library
 
-# Setup
+# Get Started
 
 ```ino
 struct setup pin[i] = { input1, input2, dc };
@@ -21,9 +21,9 @@ struct setup pin[i] = { input1, input2, dc };
 struct setup pin1 = { 1, 2, 3 };
 ```
 
-# Functions
+## Functions
 
-## moveDirectCurrent
+### moveDirectCurrent
 
 ```ino
 moveDirectCurrent(int i, int mode1, int mode2, const speed);
