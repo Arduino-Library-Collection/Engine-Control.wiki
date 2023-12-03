@@ -7,7 +7,7 @@
 struct setup pin[i] = { input1, input2, dc };
 ```
 
-**Description** Set the required pins
+**Description** Configure the library
 
 **Parameters**
 * `[i]` Number of the setup profile
