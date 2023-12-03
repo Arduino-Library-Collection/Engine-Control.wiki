@@ -10,7 +10,7 @@ struct setup pin[i] = { input1, input2, dc };
 **Description** Set the required pins
 
 **Parameters**
-* `[i]` Number of the instance
+* `[i]` Number of the setup profile
 * `input1` IN1 Pin
 * `input2` IN2 Pin
 * `dc` DC Pin
@@ -32,7 +32,7 @@ moveDirectCurrent(int i, int mode1, int mode2, const speed);
 **Description** Control the Direct Current motor
 
 **Parameters**
-* `i` Pin Number defined in the Setup
+* `i` Index of the setup pin
 * `mode` LOW or HIGH defined as 0 or 1
 * `speed [optional]` Maximum Value of the rotation is 255
 
