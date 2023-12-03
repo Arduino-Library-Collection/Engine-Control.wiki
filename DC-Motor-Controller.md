@@ -33,5 +33,7 @@ struct setup pin2 = { 1, 2, 3 }
 #### moveDC
 
 ```ino
-moveDC(int mode, const speed);
+moveDC(int pin_number, int mode, const speed);
 ```
+
+`pin_number` `Pin Number defined in the [Setup](#setup)`
