@@ -7,19 +7,19 @@
 struct setup pin[i] = { input1, input2, dc }
 ```
 
-### `[i]`
+`[i]`
 
 Number of the instance
 
-### `input1`
+`input1`
 
 IN1 Pin
 
-### `input2`
+`input2`
 
 IN2 Pin
 
-### `dc`
+`dc`
 
 DC Pin
 
@@ -40,14 +40,14 @@ struct setup pin2 = { 1, 2, 3 }
 moveDC(int pin_number, int mode, const speed);
 ```
 
-### `pin_number`
+`pin_number`
 
 Pin Number defined in the Setup
 
-### `mode`
+`mode`
 
 LOW or HIGH defined as 0 or 1
 
-### `speed`
+`speed`
 
 Maximum Value of the rotation is 255
