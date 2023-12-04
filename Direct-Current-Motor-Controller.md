@@ -4,7 +4,7 @@
 # Get Started
 
 ```ino
-struct setup1 pin[i] = { input1, input2, dc };
+DirectCurrentConfig pin[i] = { input1, input2, dc };
 ```
 
 **Description** Configure the functions
@@ -18,7 +18,7 @@ struct setup1 pin[i] = { input1, input2, dc };
 **Example**
 
 ```ino
-struct setup1 pin1 = { 1, 2, 3 };
+DirectCurrentConfig pin1 = { 1, 2, 3 };
 ```
 
 # Functions
