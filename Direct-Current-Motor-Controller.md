@@ -26,7 +26,7 @@ DirectCurrentConfig pin1 = { 1, 2, 3 };
 ## moveDirectCurrent
 
 ```ino
-moveDirectCurrent(int i, int mode1, int mode2, const speed);
+moveDirectCurrent(int i, int mode1, int mode2, int speed);
 ```
 
 **Description** Control the Direct Current motor
