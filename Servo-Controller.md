@@ -1,7 +1,7 @@
 # Get Started
 
 ```ino
-struct setup2 pin[i] = { int servo };
+ServoConfig pin[i] = { int servo };
 ```
 
 **Description** Configure the functions
@@ -13,7 +13,7 @@ struct setup2 pin[i] = { int servo };
 **Example**
 
 ```ino
-struct setup2 pin1 = {5};
+ServoConfig pin1 = {5};
 ```
 
 # Functions
