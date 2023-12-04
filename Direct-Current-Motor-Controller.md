@@ -39,5 +39,5 @@ moveDirectCurrent(int i, int mode1, int mode2, const speed);
 **Example**
 
 ```ino
-moveDC(1, 1, 0, 200);
+moveDirectCurrent(1, 1, 0, 200);
 ```
